@@ -41,7 +41,7 @@ normalize-path = "0.2.3"
 notify-debouncer-full = "0.8.0"
 pathdiff = "0.2.3"
 regex = "1.13.2"
-self_update = { version = "1.3.3", default-features = false, features = [
+self_update = { version = "1.3.4", default-features = false, features = [
   "github",
   "reqwest",
   "rustls",
